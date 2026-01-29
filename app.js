@@ -54,3 +54,26 @@ sayWorld();
 //Q7
 user.birthday = "2000-09-27";
 user.sayHello = sayHello();
+
+//Q8
+let calc = {};
+
+calc.add = function(x, y) {
+  console.log(x + y);
+}
+calc.add(3,4);
+
+calc.subtract = function (x,y) {
+  console.log(x-y);
+}
+calc.subtract(15,5);
+
+calc.multiply = function(x,y) {
+  console.log(x * y);
+}
+calc.multiply(7,7);
+
+calc.divide = function(x,y) {
+  console.log(x / y);
+}
+calc.divide(30,6)
