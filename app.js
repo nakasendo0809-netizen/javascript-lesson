@@ -2,4 +2,8 @@
 let nicname,age;
 nicname = "はーちゃん";
 age = 30;
-console.log("私のニックネームは、" + nicname + "です。年齢は" + age + "です。")
+console.log("私のニックネームは、" + nicname + "です。年齢は" + age + "です。");
+
+//Q2
+let languages = ["JavaScript","PHP","Ruby","Python","Go"];
+console.log(`私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`);
