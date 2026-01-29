@@ -85,3 +85,6 @@ function remainder (x,y) {
 const result = remainder(5,3);
 console.log("5を3で割った余りは" + result + "です。");
 
+//Q10
+/* x は関数 foo のブロック内で宣言されたローカル変数であり、スコープが関数内部に限定されている。
+そのため、関数外から x を参照しようとしても参照できない。 */
