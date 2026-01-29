@@ -76,4 +76,12 @@ calc.multiply(7,7);
 calc.divide = function(x,y) {
   console.log(x / y);
 }
-calc.divide(30,6)
+calc.divide(30,6);
+
+//Q9
+function remainder (x,y) {
+  return x % y;
+}
+const result = remainder(5,3);
+console.log("5を3で割った余りは" + result + "です。");
+
