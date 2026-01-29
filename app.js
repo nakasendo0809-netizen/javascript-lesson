@@ -40,3 +40,13 @@ console.log (playerList[1].favorites[1]);
 //Q5
 let ageAverage = (playerList[0].age + playerList[1].age + playerList[2].age) / 3
 console.log(ageAverage);
+
+//Q6
+function sayHello (){
+  console.log ("Hello");
+}
+sayHello();
+let sayWorld = function() {
+  console.log ("World");
+}
+sayWorld();
